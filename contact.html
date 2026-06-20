@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact &amp; Free Quote | Alabama Landscaping Services, L.L.C.</title>
+  <meta name="description" content="Contact Alabama Landscaping Services in Mobile, AL. Call +1 251-295-3562 or request a free quote for lawn care, landscaping, and outdoor property services." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ================= HEADER / NAV ================= -->
+  <header class="site-header">
+    <div class="container">
+      <nav class="nav" aria-label="Primary">
+        <a href="index.html" class="brand" aria-label="Alabama Landscaping Services home">
+          <span class="brand__mark" aria-hidden="true">🌿</span>
+          <span class="brand__name">
+            Alabama Landscaping
+            <small>Services, L.L.C.</small>
+          </span>
+        </a>
+
+        <button class="nav__toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-menu">
+          <span></span><span></span><span></span>
+        </button>
+
+        <ul class="nav__menu" id="nav-menu">
+          <li><a class="nav__link" href="index.html">Home</a></li>
+          <li><a class="nav__link" href="about.html">About</a></li>
+          <li><a class="nav__link" href="services.html">Services</a></li>
+          <li><a class="nav__link" href="gallery.html">Gallery</a></li>
+          <li><a class="nav__link" href="contact.html">Contact</a></li>
+          <li class="nav__cta"><a class="btn btn--primary" href="contact.html">Request a Quote</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= PAGE HERO ================= -->
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-hero__inner">
+          <p class="breadcrumb"><a href="index.html">Home</a> / Contact</p>
+          <h1>Contact Us &amp; Request a Free Quote</h1>
+          <p>Tell us about your property and what you need. We'll get back to you
+             quickly with a free, no-obligation estimate.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT INFO + FORM ================= -->
+    <section class="section">
+      <div class="container">
+        <div class="split" style="align-items:flex-start;">
+
+          <!-- Left: contact details -->
+          <div class="reveal">
+            <span class="eyebrow" style="color:var(--lawn-green);font-weight:600;letter-spacing:.12em;text-transform:uppercase;font-size:.85rem;">Get in Touch</span>
+            <h2>We're Here to Help</h2>
+            <p>Prefer to talk it through? Give us a call — we're happy to answer
+               questions and schedule a visit at a time that works for you.</p>
+
+            <div class="contact-cards" style="margin-top:1.75rem;">
+              <div class="contact-card">
+                <span class="card__icon" aria-hidden="true">📞</span>
+                <div>
+                  <strong>Call or Text</strong>
+                  <a href="tel:+12512953562">+1 251-295-3562</a>
+                </div>
+              </div>
+
+              <div class="contact-card">
+                <span class="card__icon" aria-hidden="true">📍</span>
+                <div>
+                  <strong>Service Area</strong>
+                  <span>Mobile, Alabama &amp; surrounding areas</span>
+                </div>
+              </div>
+
+              <div class="contact-card">
+                <span class="card__icon" aria-hidden="true">🕒</span>
+                <div>
+                  <strong>Hours</strong>
+                  <span>Monday–Saturday, by appointment</span>
+                </div>
+              </div>
+            </div>
+
+            <div style="margin-top:1.5rem;">
+              <a class="btn btn--outline" href="https://maps.app.goo.gl/wZtzeSeM5WALPf8j7" target="_blank" rel="noopener">
+                📍 View on Google Maps
+              </a>
+            </div>
+          </div>
+
+          <!-- Right: quote request form -->
+          <div class="reveal">
+            <div class="form-wrap">
+              <h2 style="font-size:1.6rem;margin-bottom:.5rem;">Request a Free Quote</h2>
+              <p style="color:var(--text-muted);margin-bottom:1.5rem;">
+                Fields marked <span class="req">*</span> are required.
+              </p>
+
+              <!-- Success message (shown by JS after a valid submit) -->
+              <div class="form-success" id="form-success" role="status" aria-live="polite">
+                <span class="icon" aria-hidden="true">✅</span>
+                <span>
+                  <strong>Thank you! Your request has been received.</strong>
+                  We'll be in touch soon to discuss your free quote.
+                </span>
+              </div>
+
+              <!-- novalidate lets our JS handle validation/messages -->
+              <form id="quote-form" novalidate>
+                <div class="form-grid">
+                  <div class="form-group">
+                    <label for="fullName">Full Name <span class="req">*</span></label>
+                    <input type="text" id="fullName" name="fullName" autocomplete="name" required />
+                    <span class="error-msg" aria-live="polite"></span>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="phone">Phone Number <span class="req">*</span></label>
+                    <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="+1 251-555-0000" required />
+                    <span class="error-msg" aria-live="polite"></span>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="email">Email Address <span class="req">*</span></label>
+                    <input type="email" id="email" name="email" autocomplete="email" placeholder="you@example.com" required />
+                    <span class="error-msg" aria-live="polite"></span>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="address">Property Address</label>
+                    <input type="text" id="address" name="address" autocomplete="street-address" placeholder="Street, City, AL" />
+                    <span class="error-msg" aria-live="polite"></span>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="serviceType">Service Type <span class="req">*</span></label>
+                    <select id="serviceType" name="serviceType" required>
+                      <option value="">Select a service…</option>
+                      <option>Lawn Mowing &amp; Maintenance</option>
+                      <option>Landscape Design</option>
+                      <option>Garden Bed Installation</option>
+                      <option>Mulching</option>
+                      <option>Tree &amp; Shrub Trimming</option>
+                      <option>Seasonal Cleanup</option>
+                      <option>Sod &amp; Grass Care</option>
+                      <option>Pressure Washing</option>
+                      <option>Commercial Landscaping</option>
+                      <option>Curb Appeal / Pre-Listing Prep</option>
+                      <option>Other / Not Sure</option>
+                    </select>
+                    <span class="error-msg" aria-live="polite"></span>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="propertyType">Residential / Commercial <span class="req">*</span></label>
+                    <select id="propertyType" name="propertyType" required>
+                      <option value="">Select one…</option>
+                      <option>Residential</option>
+                      <option>Commercial</option>
+                    </select>
+                    <span class="error-msg" aria-live="polite"></span>
+                  </div>
+
+                  <div class="form-group form-group--full">
+                    <label for="contactMethod">Preferred Contact Method <span class="req">*</span></label>
+                    <select id="contactMethod" name="contactMethod" required>
+                      <option value="">Select one…</option>
+                      <option>Phone Call</option>
+                      <option>Text Message</option>
+                      <option>Email</option>
+                    </select>
+                    <span class="error-msg" aria-live="polite"></span>
+                  </div>
+
+                  <div class="form-group form-group--full">
+                    <label for="details">Project Details <span class="req">*</span></label>
+                    <textarea id="details" name="details" placeholder="Tell us about your property, what you'd like done, and any timing or budget notes." required></textarea>
+                    <span class="error-msg" aria-live="polite"></span>
+                  </div>
+
+                  <div class="form-group form-group--full">
+                    <button type="submit" class="btn btn--primary btn--block">Send My Request</button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= MAP ================= -->
+    <section class="section section--soft">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Find Us</span>
+          <h2>Serving the Greater Mobile Area</h2>
+          <p>Based in Mobile, Alabama and serving the surrounding communities.</p>
+        </div>
+        <div class="reveal">
+          <!-- Google Maps embed centered on Mobile, AL -->
+          <iframe
+            class="map-embed"
+            title="Map of Mobile, Alabama service area"
+            src="https://www.google.com/maps?q=Mobile,+Alabama&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+          <div class="text-center" style="margin-top:1.5rem;">
+            <a class="btn btn--outline" href="https://maps.app.goo.gl/wZtzeSeM5WALPf8j7" target="_blank" rel="noopener">
+              Open in Google Maps
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FAQ ================= -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Questions</span>
+          <h2>Frequently Asked Questions</h2>
+          <p>A few of the things customers ask us most. Don't see your question?
+             Just give us a call.</p>
+        </div>
+
+        <div class="faq reveal">
+          <details class="faq-item">
+            <summary>Do you offer free estimates?</summary>
+            <div class="faq-body">
+              Yes. We provide free, no-obligation estimates for all of our
+              services. Tell us about your property and we'll give you clear,
+              honest pricing before any work begins.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Do you serve commercial properties?</summary>
+            <div class="faq-body">
+              Absolutely. We work with homeowners as well as offices, rentals,
+              retail, and other commercial properties. We can set up recurring
+              grounds maintenance on a schedule that fits your business.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>What areas do you serve?</summary>
+            <div class="faq-body">
+              We're based in Mobile, Alabama and serve the city and surrounding
+              communities. If you're not sure whether you're in our service area,
+              reach out and we'll be glad to let you know.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Can I request recurring lawn care?</summary>
+            <div class="faq-body">
+              Yes. Many of our customers choose weekly, bi-weekly, or monthly
+              service. We'll recommend a schedule that keeps your lawn healthy
+              and looking its best year-round.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Can you help improve curb appeal before selling a home?</summary>
+            <div class="faq-body">
+              Definitely. We offer curb appeal and pre-listing cleanups designed
+              to make a property show its best — mowing, trimming, fresh beds, and
+              tidy-ups that boost first impressions for photos and showings.
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <div class="brand">
+            <span class="brand__mark" aria-hidden="true">🌿</span>
+            <span class="brand__name">Alabama Landscaping<br />Services, L.L.C.</span>
+          </div>
+          <p>Professional landscaping and lawn care for homes and businesses in
+             Mobile, Alabama and the surrounding areas.</p>
+        </div>
+        <div>
+          <h4>Pages</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Services</h4>
+          <ul class="footer-links">
+            <li><a href="services.html">Lawn Care</a></li>
+            <li><a href="services.html">Landscape Design</a></li>
+            <li><a href="services.html">Seasonal Cleanups</a></li>
+            <li><a href="services.html">Commercial Care</a></li>
+            <li><a href="services.html">Curb Appeal Prep</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Get in Touch</h4>
+          <ul class="footer-contact">
+            <li><span aria-hidden="true">📞</span> <a href="tel:+12512953562">+1 251-295-3562</a></li>
+            <li><span aria-hidden="true">📍</span> <a href="https://maps.app.goo.gl/wZtzeSeM5WALPf8j7" target="_blank" rel="noopener">Mobile, Alabama</a></li>
+            <li><span aria-hidden="true">🕒</span> <span>Mon–Sat, by appointment</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span id="year">2026</span> Alabama Landscaping Services, L.L.C. All rights reserved.</span>
+        <span>Serving Mobile, Alabama &amp; surrounding areas.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

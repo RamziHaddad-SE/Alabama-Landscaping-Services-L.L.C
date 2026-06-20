@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery | Alabama Landscaping Services, L.L.C.</title>
+  <meta name="description" content="Browse our landscaping gallery — lawn care, landscape design, garden beds, cleanups, commercial properties, and before &amp; after projects in Mobile, Alabama." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ================= HEADER / NAV ================= -->
+  <header class="site-header">
+    <div class="container">
+      <nav class="nav" aria-label="Primary">
+        <a href="index.html" class="brand" aria-label="Alabama Landscaping Services home">
+          <span class="brand__mark" aria-hidden="true">🌿</span>
+          <span class="brand__name">
+            Alabama Landscaping
+            <small>Services, L.L.C.</small>
+          </span>
+        </a>
+
+        <button class="nav__toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-menu">
+          <span></span><span></span><span></span>
+        </button>
+
+        <ul class="nav__menu" id="nav-menu">
+          <li><a class="nav__link" href="index.html">Home</a></li>
+          <li><a class="nav__link" href="about.html">About</a></li>
+          <li><a class="nav__link" href="services.html">Services</a></li>
+          <li><a class="nav__link" href="gallery.html">Gallery</a></li>
+          <li><a class="nav__link" href="contact.html">Contact</a></li>
+          <li class="nav__cta"><a class="btn btn--primary" href="contact.html">Request a Quote</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= PAGE HERO ================= -->
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-hero__inner">
+          <p class="breadcrumb"><a href="index.html">Home</a> / Gallery</p>
+          <h1>Our Work Gallery</h1>
+          <p>A selection of recent landscaping and lawn care projects across
+             Mobile, Alabama. Use the filters to explore by category.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= GALLERY ================= -->
+    <section class="section">
+      <div class="container">
+
+        <!-- Filter buttons (controlled via js/main.js) -->
+        <div class="gallery-filters" role="group" aria-label="Filter gallery by category">
+          <button class="filter-btn is-active" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter-btn" data-filter="lawn-care" aria-pressed="false">Lawn Care</button>
+          <button class="filter-btn" data-filter="design" aria-pressed="false">Design</button>
+          <button class="filter-btn" data-filter="cleanups" aria-pressed="false">Cleanups</button>
+          <button class="filter-btn" data-filter="commercial" aria-pressed="false">Commercial</button>
+        </div>
+
+        <!-- Gallery grid. Each item carries a data-category used for filtering. -->
+        <div class="gallery-grid">
+
+          <!-- Lawn Care -->
+          <figure class="gallery-item" data-category="lawn-care" tabindex="0"
+                  style="background-image:url('https://images.unsplash.com/photo-1558904541-efa843a96f01?auto=format&fit=crop&w=800&q=80');">
+            <figcaption class="gallery-item__overlay">
+              <strong>Freshly Mowed Lawn</strong>
+              <span>Lawn Care</span>
+            </figcaption>
+          </figure>
+
+          <!-- Landscape Design -->
+          <figure class="gallery-item" data-category="design" tabindex="0"
+                  style="background-image:url('https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?auto=format&fit=crop&w=800&q=80');">
+            <figcaption class="gallery-item__overlay">
+              <strong>Front Yard Design</strong>
+              <span>Landscape Design</span>
+            </figcaption>
+          </figure>
+
+          <!-- Garden Beds (filtered under Design) -->
+          <figure class="gallery-item" data-category="design" tabindex="0"
+                  style="background-image:url('https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=800&q=80');">
+            <figcaption class="gallery-item__overlay">
+              <strong>Layered Garden Beds</strong>
+              <span>Garden Beds</span>
+            </figcaption>
+          </figure>
+
+          <!-- Cleanups -->
+          <figure class="gallery-item" data-category="cleanups" tabindex="0"
+                  style="background-image:url('https://images.unsplash.com/photo-1530541930197-ff16ac917b0e?auto=format&fit=crop&w=800&q=80');">
+            <figcaption class="gallery-item__overlay">
+              <strong>Seasonal Yard Cleanup</strong>
+              <span>Cleanups</span>
+            </figcaption>
+          </figure>
+
+          <!-- Commercial -->
+          <figure class="gallery-item" data-category="commercial" tabindex="0"
+                  style="background-image:url('https://images.unsplash.com/photo-1604762524889-3e2fcc145683?auto=format&fit=crop&w=800&q=80');">
+            <figcaption class="gallery-item__overlay">
+              <strong>Commercial Grounds</strong>
+              <span>Commercial Properties</span>
+            </figcaption>
+          </figure>
+
+          <!-- Lawn Care -->
+          <figure class="gallery-item" data-category="lawn-care" tabindex="0"
+                  style="background-image:url('https://images.unsplash.com/photo-1599629954294-14df9ec8bc05?auto=format&fit=crop&w=800&q=80');">
+            <figcaption class="gallery-item__overlay">
+              <strong>Healthy Green Turf</strong>
+              <span>Lawn Care</span>
+            </figcaption>
+          </figure>
+
+          <!-- Design -->
+          <figure class="gallery-item" data-category="design" tabindex="0"
+                  style="background-image:url('https://images.unsplash.com/photo-1591857177580-dc82b9ac4e1e?auto=format&fit=crop&w=800&q=80');">
+            <figcaption class="gallery-item__overlay">
+              <strong>Backyard Landscape</strong>
+              <span>Landscape Design</span>
+            </figcaption>
+          </figure>
+
+          <!-- Cleanups / Before &amp; After -->
+          <figure class="gallery-item" data-category="cleanups" tabindex="0"
+                  style="background-image:url('https://images.unsplash.com/photo-1567331711402-509c12c41959?auto=format&fit=crop&w=800&q=80');">
+            <figcaption class="gallery-item__overlay">
+              <strong>Before &amp; After Cleanup</strong>
+              <span>Before &amp; After</span>
+            </figcaption>
+          </figure>
+
+          <!-- Commercial -->
+          <figure class="gallery-item" data-category="commercial" tabindex="0"
+                  style="background-image:url('https://images.unsplash.com/photo-1497250681960-ef046c08a56e?auto=format&fit=crop&w=800&q=80');">
+            <figcaption class="gallery-item__overlay">
+              <strong>Office Landscaping</strong>
+              <span>Commercial Properties</span>
+            </figcaption>
+          </figure>
+
+          <!-- Design / Garden Beds -->
+          <figure class="gallery-item" data-category="design" tabindex="0"
+                  style="background-image:url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=800&q=80');">
+            <figcaption class="gallery-item__overlay">
+              <strong>Flowering Garden Bed</strong>
+              <span>Garden Beds</span>
+            </figcaption>
+          </figure>
+
+          <!-- Lawn Care / Before &amp; After -->
+          <figure class="gallery-item" data-category="lawn-care" tabindex="0"
+                  style="background-image:url('https://images.unsplash.com/photo-1592417817098-8fd3d9eb14a5?auto=format&fit=crop&w=800&q=80');">
+            <figcaption class="gallery-item__overlay">
+              <strong>Lawn Renewal — Before &amp; After</strong>
+              <span>Before &amp; After</span>
+            </figcaption>
+          </figure>
+
+          <!-- Cleanups -->
+          <figure class="gallery-item" data-category="cleanups" tabindex="0"
+                  style="background-image:url('https://images.unsplash.com/photo-1572883454114-1cf0031ede2a?auto=format&fit=crop&w=800&q=80');">
+            <figcaption class="gallery-item__overlay">
+              <strong>Pressure-Washed Walkway</strong>
+              <span>Cleanups</span>
+            </figcaption>
+          </figure>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CTA ================= -->
+    <section class="section cta-band">
+      <div class="container">
+        <h2>Like What You See?</h2>
+        <p>Let's create results like these for your property. Request a free
+           quote and tell us about your project.</p>
+        <div class="cta-band__actions">
+          <a href="contact.html" class="btn btn--light">Request a Free Quote</a>
+          <a href="services.html" class="btn btn--secondary">Explore Services</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <div class="brand">
+            <span class="brand__mark" aria-hidden="true">🌿</span>
+            <span class="brand__name">Alabama Landscaping<br />Services, L.L.C.</span>
+          </div>
+          <p>Professional landscaping and lawn care for homes and businesses in
+             Mobile, Alabama and the surrounding areas.</p>
+        </div>
+        <div>
+          <h4>Pages</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Services</h4>
+          <ul class="footer-links">
+            <li><a href="services.html">Lawn Care</a></li>
+            <li><a href="services.html">Landscape Design</a></li>
+            <li><a href="services.html">Seasonal Cleanups</a></li>
+            <li><a href="services.html">Commercial Care</a></li>
+            <li><a href="services.html">Curb Appeal Prep</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Get in Touch</h4>
+          <ul class="footer-contact">
+            <li><span aria-hidden="true">📞</span> <a href="tel:+12512953562">+1 251-295-3562</a></li>
+            <li><span aria-hidden="true">📍</span> <a href="https://maps.app.goo.gl/wZtzeSeM5WALPf8j7" target="_blank" rel="noopener">Mobile, Alabama</a></li>
+            <li><span aria-hidden="true">🕒</span> <span>Mon–Sat, by appointment</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span id="year">2026</span> Alabama Landscaping Services, L.L.C. All rights reserved.</span>
+        <span>Serving Mobile, Alabama &amp; surrounding areas.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
